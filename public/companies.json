@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Google",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 2,
+    "name": "Microsoft",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 3,
+    "name": "Amazon",
+    "location": "USA",
+    "industry": "E-Commerce"
+  },
+  {
+    "id": 4,
+    "name": "Reliance",
+    "location": "India",
+    "industry": "Finance"
+  },
+  {
+    "id": 5,
+    "name": "Infosys",
+    "location": "India",
+    "industry": "IT Services"
+  },
+  {
+    "id": 6,
+    "name": "TCS",
+    "location": "India",
+    "industry": "IT Services"
+  },
+  {
+    "id": 7,
+    "name": "Walmart",
+    "location": "USA",
+    "industry": "Retail"
+  },
+  {
+    "id": 8,
+    "name": "Meta",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 9,
+    "name": "IBM",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 10,
+    "name": "Accenture",
+    "location": "Ireland",
+    "industry": "Consulting"
+  },
+  {
+    "id": 11,
+    "name": "Capgemini",
+    "location": "France",
+    "industry": "Consulting"
+  },
+  {
+    "id": 12,
+    "name": "HCL",
+    "location": "India",
+    "industry": "IT Services"
+  },
+  {
+    "id": 13,
+    "name": "Oracle",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 14,
+    "name": "Samsung",
+    "location": "South Korea",
+    "industry": "Electronics"
+  },
+  {
+    "id": 15,
+    "name": "Sony",
+    "location": "Japan",
+    "industry": "Electronics"
+  },
+  {
+    "id": 16,
+    "name": "Uber",
+    "location": "USA",
+    "industry": "Transport"
+  },
+  {
+    "id": 17,
+    "name": "Lyft",
+    "location": "USA",
+    "industry": "Transport"
+  },
+  {
+    "id": 18,
+    "name": "Flipkart",
+    "location": "India",
+    "industry": "E-Commerce"
+  },
+  {
+    "id": 19,
+    "name": "Paytm",
+    "location": "India",
+    "industry": "Fintech"
+  },
+  {
+    "id": 20,
+    "name": "PhonePe",
+    "location": "India",
+    "industry": "Fintech"
+  },
+  {
+    "id": 21,
+    "name": "Adobe",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 22,
+    "name": "Netflix",
+    "location": "USA",
+    "industry": "Streaming"
+  },
+  {
+    "id": 23,
+    "name": "Disney",
+    "location": "USA",
+    "industry": "Entertainment"
+  },
+  {
+    "id": 24,
+    "name": "Pepsi",
+    "location": "USA",
+    "industry": "Food & Beverage"
+  },
+  {
+    "id": 25,
+    "name": "Coca-Cola",
+    "location": "USA",
+    "industry": "Food & Beverage"
+  },
+  {
+    "id": 26,
+    "name": "Deloitte",
+    "location": "USA",
+    "industry": "Consulting"
+  },
+  {
+    "id": 27,
+    "name": "EY",
+    "location": "UK",
+    "industry": "Consulting"
+  },
+  {
+    "id": 28,
+    "name": "KPMG",
+    "location": "Netherlands",
+    "industry": "Consulting"
+  },
+  {
+    "id": 29,
+    "name": "PwC",
+    "location": "UK",
+    "industry": "Consulting"
+  },
+  {
+    "id": 30,
+    "name": "Siemens",
+    "location": "Germany",
+    "industry": "Engineering"
+  },
+  {
+    "id": 31,
+    "name": "Bosch",
+    "location": "Germany",
+    "industry": "Engineering"
+  },
+  {
+    "id": 32,
+    "name": "NVIDIA",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 33,
+    "name": "AMD",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 34,
+    "name": "Intel",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 35,
+    "name": "Qualcomm",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 36,
+    "name": "Dell",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 37,
+    "name": "HP",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 38,
+    "name": "Lenovo",
+    "location": "China",
+    "industry": "Electronics"
+  },
+  {
+    "id": 39,
+    "name": "Xiaomi",
+    "location": "China",
+    "industry": "Electronics"
+  },
+  {
+    "id": 40,
+    "name": "Tencent",
+    "location": "China",
+    "industry": "Tech"
+  },
+  {
+    "id": 41,
+    "name": "Alibaba",
+    "location": "China",
+    "industry": "E-Commerce"
+  },
+  {
+    "id": 42,
+    "name": "Zoom",
+    "location": "USA",
+    "industry": "Tech"
+  },
+  {
+    "id": 43,
+    "name": "Canva",
+    "location": "Australia",
+    "industry": "Design"
+  },
+  {
+    "id": 44,
+    "name": "Spotify",
+    "location": "Sweden",
+    "industry": "Streaming"
+  },
+  {
+    "id": 45,
+    "name": "Uber Eats",
+    "location": "USA",
+    "industry": "Food Delivery"
+  },
+  {
+    "id": 46,
+    "name": "Zomato",
+    "location": "India",
+    "industry": "Food Delivery"
+  },
+  {
+    "id": 47,
+    "name": "Swiggy",
+    "location": "India",
+    "industry": "Food Delivery"
+  },
+  {
+    "id": 48,
+    "name": "OLA",
+    "location": "India",
+    "industry": "Transport"
+  },
+  {
+    "id": 49,
+    "name": "Airbnb",
+    "location": "USA",
+    "industry": "Hospitality"
+  },
+  {
+    "id": 50,
+    "name": "Stripe",
+    "location": "USA",
+    "industry": "Fintech"
+  }
+]
